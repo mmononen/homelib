@@ -10226,7 +10226,7 @@
     "kustantaja": "Tammi",
     "suomentaja": "Bützow, Helene",
     "alkuperamaa": "Kiina",
-    "luettu_pvm": null,
+    "luettu_pvm": "2026-11-26",
     "hyllyssa": true,
     "luku_tilastoihin": true
   },
@@ -16063,6 +16063,32 @@
     "kustantaja": "WSOY",
     "suomentaja": null,
     "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1237,
+    "kirjailija": "Hemingway, Ernest",
+    "nimi": "Kuolema iltapäivällä",
+    "julkaisuvuosi": 1932,
+    "sivumaara": 371,
+    "kustantaja": "Tammi",
+    "suomentaja": "Tainio, Tauno",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1238,
+    "kirjailija": "Eco, Umberto",
+    "nimi": "Ruusun nimi",
+    "julkaisuvuosi": 1980,
+    "sivumaara": 632,
+    "kustantaja": "WSOY",
+    "suomentaja": "Buffa, Aira",
+    "alkuperamaa": "Italia",
     "luettu_pvm": null,
     "hyllyssa": true,
     "luku_tilastoihin": true
