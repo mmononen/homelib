@@ -16378,6 +16378,84 @@
     "luettu_pvm": null,
     "hyllyssa": true,
     "luku_tilastoihin": true
+  },
+  {
+    "id": 1261,
+    "kirjailija": "Munro, Alice",
+    "nimi": "Liian paljon onnea",
+    "julkaisuvuosi": 2009,
+    "sivumaara": 365,
+    "kustantaja": "Tammi",
+    "suomentaja": "Rikman, Kristiina",
+    "alkuperamaa": "Kanada",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1262,
+    "kirjailija": "Munro, Alice",
+    "nimi": "Kallis elämä",
+    "julkaisuvuosi": 2012,
+    "sivumaara": 318,
+    "kustantaja": "Tammi",
+    "suomentaja": "Rikman, Kristiina",
+    "alkuperamaa": "Kanada",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1263,
+    "kirjailija": "Munro, Alice",
+    "nimi": "Karkulainen",
+    "julkaisuvuosi": 2004,
+    "sivumaara": 386,
+    "kustantaja": "Tammi",
+    "suomentaja": "Rikman, Kristiina",
+    "alkuperamaa": "Kanada",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1264,
+    "kirjailija": "Morrison, Toni",
+    "nimi": "Armolahja",
+    "julkaisuvuosi": 2008,
+    "sivumaara": 189,
+    "kustantaja": "Tammi",
+    "suomentaja": "Loponen, Seppo",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1265,
+    "kirjailija": "Strout, Elizabeth",
+    "nimi": "Voi William!",
+    "julkaisuvuosi": 2021,
+    "sivumaara": 226,
+    "kustantaja": "Tammi",
+    "suomentaja": "Rikman, Kristiina",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1266,
+    "kirjailija": "Phillips, Jayne Anne",
+    "nimi": "Murhenäytelmä",
+    "julkaisuvuosi": 2013,
+    "sivumaara": 584,
+    "kustantaja": "Tammi",
+    "suomentaja": "Juva, Kersti",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
   }
 
 
