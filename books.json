@@ -12411,7 +12411,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2026-11-03",
-    "hyllyssa": true,
+    "hyllyssa": false,
     "luku_tilastoihin": true
   },
   {
@@ -16222,7 +16222,164 @@
     "luettu_pvm": null,
     "hyllyssa": true,
     "luku_tilastoihin": true
+  },
+  {
+    "id": 1249,
+    "kirjailija": "Mantel, Hilary",
+    "nimi": "Kuningashuone",
+    "julkaisuvuosi": 2020,
+    "sivumaara": 922,
+    "kustantaja": "Teos",
+    "suomentaja": "Sivenius, Kaisa",
+    "alkuperamaa": "Iso-Britannia",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1250,
+    "kirjailija": "Bierce, Ambrose",
+    "nimi": "Lyhyitä tarinoita",
+    "julkaisuvuosi": 1909,
+    "sivumaara": 91,
+    "kustantaja": "Nastamuumio",
+    "suomentaja": "Koste, Asmo",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1251,
+    "kirjailija": "West, Nathanael",
+    "nimi": "Balso Snellin unielämä",
+    "julkaisuvuosi": 1931,
+    "sivumaara": 92,
+    "kustantaja": "Nastamuumio",
+    "suomentaja": "Koste, Asmo",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1252,
+    "kirjailija": "Carroll, Jim",
+    "nimi": "Koripallopäiväkirjat",
+    "julkaisuvuosi": 1978,
+    "sivumaara": 194,
+    "kustantaja": "Nastamuumio",
+    "suomentaja": "Koste, Asmo",
+    "alkuperamaa": "Yhdysvallat",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1253,
+    "kirjailija": "Kettu, Katja",
+    "nimi": "Surujenkerääjä",
+    "julkaisuvuosi": 2005,
+    "sivumaara": 265,
+    "kustantaja": "WSOY",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1254,
+    "kirjailija": "Pelo, Riikka",
+    "nimi": "Jokapäiväinen elämämme",
+    "julkaisuvuosi": 2013,
+    "sivumaara": 521,
+    "kustantaja": "Teos",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1255,
+    "kirjailija": "Kotro, Arno",
+    "nimi": "Sanovat sitä rakkaudeksi",
+    "julkaisuvuosi": 2003,
+    "sivumaara": 134,
+    "kustantaja": "Like",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1256,
+    "kirjailija": "Snellman, Anja (Kauranen)",
+    "nimi": "Harry H.",
+    "julkaisuvuosi": 2007,
+    "sivumaara": 146,
+    "kustantaja": "Tammi",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1257,
+    "kirjailija": "Aleneff, Henri",
+    "nimi": "Huoleton maailma",
+    "julkaisuvuosi": 2021,
+    "sivumaara": 272,
+    "kustantaja": "Pavitra 108",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1258,
+    "kirjailija": "Lundberg, Ulla-Lena",
+    "nimi": "Jää",
+    "julkaisuvuosi": 2012,
+    "sivumaara": 574,
+    "kustantaja": "Teos / Söderströms",
+    "suomentaja": "Vallisaari, Leena",
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1259,
+    "kirjailija": "Rönkä, Antti",
+    "nimi": "Nocturnoo 21:07",
+    "julkaisuvuosi": 2021,
+    "sivumaara": 190,
+    "kustantaja": "Gummerus",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1260,
+    "kirjailija": "Viikari, Joni",
+    "nimi": "Varjon alla",
+    "julkaisuvuosi": 2025,
+    "sivumaara": 108,
+    "kustantaja": "Joni Viikari",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
   }
+
 
 ]
 
