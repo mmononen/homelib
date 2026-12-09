@@ -16560,6 +16560,58 @@
     "luettu_pvm": null,
     "hyllyssa": true,
     "luku_tilastoihin": true
+  },
+  {
+    "id": 1275,
+    "kirjailija": "Salmela, Alexandra",
+    "nimi": "27 eli kuolema tekee taiteilijan",
+    "julkaisuvuosi": 2010,
+    "sivumaara": 311,
+    "kustantaja": "Teos",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1276,
+    "kirjailija": "Hesse, Hermann",
+    "nimi": "Gertrud",
+    "julkaisuvuosi": 1910,
+    "sivumaara": 224,
+    "kustantaja": "Gummerus",
+    "suomentaja": "Peromies, Aarno",
+    "alkuperamaa": "Saksa",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1277,
+    "kirjailija": "Mannerkorpi, Juha",
+    "nimi": "Jälkikuva",
+    "julkaisuvuosi": 1965,
+    "sivumaara": 153,
+    "kustantaja": "Otava",
+    "suomentaja": null,
+    "alkuperamaa": "Suomi",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
+  },
+  {
+    "id": 1278,
+    "kirjailija": "Kemal, Yaşar",
+    "nimi": "Kuolematon ruoho",
+    "julkaisuvuosi": 1968,
+    "sivumaara": 312,
+    "kustantaja": "Tammi",
+    "suomentaja": "Siikarla, Eva",
+    "alkuperamaa": "Turkki",
+    "luettu_pvm": null,
+    "hyllyssa": true,
+    "luku_tilastoihin": true
   }
 
 
