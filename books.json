@@ -1530,7 +1530,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2025-11-08",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -2869,7 +2869,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2018-06-18",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -3493,7 +3493,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2016-08-24",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -4039,7 +4039,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2012-01-15",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -4052,7 +4052,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2012-06-12",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -4091,7 +4091,7 @@
     "suomentaja": "Manner, Eeva-Liisa",
     "alkuperamaa": "Saksa",
     "luettu_pvm": "2012-06-24",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -4533,7 +4533,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2011-03-31",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -4754,7 +4754,7 @@
     "suomentaja": "Tervaharju, Hannu",
     "alkuperamaa": "Iso-Britannia",
     "luettu_pvm": "2011-04-28",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -4780,7 +4780,7 @@
     "suomentaja": "Ylilehto, Hannu",
     "alkuperamaa": "Tšekki",
     "luettu_pvm": "2011-04-30",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -6496,7 +6496,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2009-06-07",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -6600,7 +6600,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2009-06-11",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -8693,7 +8693,7 @@
     "suomentaja": "Pekkanen, Panu",
     "alkuperamaa": "Iso-Britannia",
     "luettu_pvm": "2006-10-21",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -8745,7 +8745,7 @@
     "suomentaja": "Losowitch, Katja",
     "alkuperamaa": "Venäjä",
     "luettu_pvm": "2006-10-21",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
@@ -8771,7 +8771,7 @@
     "suomentaja": null,
     "alkuperamaa": "Suomi",
     "luettu_pvm": "2006-10-21",
-    "hyllyssa": false,
+    "hyllyssa": true,
     "luku_tilastoihin": true
   },
   {
